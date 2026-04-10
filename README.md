@@ -1,7 +1,7 @@
 
 # Employee Performance EDA Project
 
-**Author:** Vasavi Mannam  
+**Author:** Gunti Ankitha
 
 ## 📌 Project Overview
 This project performs Exploratory Data Analysis (EDA) on an employee performance dataset.
