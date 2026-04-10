@@ -1,5 +1,5 @@
 # Employee Performance EDA Project
-# Author: Vasavi Mannam
+# Author: Gunti Ankitha
 
 import pandas as pd
 import matplotlib.pyplot as plt
